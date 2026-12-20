@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "C195Palomar.frozenRateWithExactObservables"
+  ],
+  "definition_names": [
+    "C195Palomar.Obs.FullClaim"
+  ],
+  "permitted_axioms": [
+    "Classical.choice",
+    "propext",
+    "Quot.sound"
+  ]
+}

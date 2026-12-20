@@ -1,0 +1,6 @@
+.lake/
+.verify/
+*.olean
+*.ilean
+*.ir
+*.trace
